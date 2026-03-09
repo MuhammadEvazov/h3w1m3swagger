@@ -1,0 +1,15 @@
+{
+    "sqltools.connections": [
+        {
+            "ssh": "Disabled",
+            "previewLimit": 50,
+            "server": "localhost",
+            "port": 2004,
+            "askForPassword": true,
+            "driver": "PostgreSQL",
+            "name": "Local Postgresql",
+            "database": "librarydb",
+            "username": "postgres"
+        }
+    ]
+}
